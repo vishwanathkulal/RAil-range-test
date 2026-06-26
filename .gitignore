@@ -1,0 +1,34 @@
+# Simplicity Studio 6
+
+# Project cache
+.projectlinkstore
+
+# Build output
+cmake_gcc/build/
+artifacts/
+
+# Temporary files
+trashed_modified_files/
+
+# IDE settings
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Build artifacts
+*.axf
+*.bin
+*.hex
+*.out
+*.elf
+*.map
+
+# Object files
+*.o
+*.obj
+*.d
